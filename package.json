@@ -1,0 +1,30 @@
+{
+  "name": "volunteer360-database-architecture",
+  "version": "1.0.0",
+  "description": "Production-ready MongoDB Atlas architecture for Volunteer360 using Mongoose",
+  "main": "src/config/db.js",
+  "type": "commonjs",
+  "scripts": {
+    "setup": "node src/scripts/setupDatabase.js",
+    "seed": "node src/scripts/seed.js",
+    "test-queries": "node src/scripts/testQueries.js",
+    "start": "node src/scripts/testQueries.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mongoose": "^8.3.1"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^9.2.0"
+  },
+  "keywords": [
+    "mongodb",
+    "mongoose",
+    "volunteer360",
+    "database-architecture",
+    "aggregation-pipeline",
+    "indexing"
+  ],
+  "author": "Volunteer360 Architecture Team",
+  "license": "MIT"
+}
